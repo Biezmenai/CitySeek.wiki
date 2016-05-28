@@ -18,3 +18,8 @@ To do:
 * Kodo optimizavimas
 * Mobili programele iphonams, androidams
 * Servo DDoS apsauga
+
+Additional:
+
+* Profile delete funkcija
+* Kazkoks client profile kur matytu savo uzduociu ivykdymus, galetu keisti
