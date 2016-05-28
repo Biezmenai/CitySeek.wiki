@@ -14,6 +14,7 @@ To do:
 * Uzduotys ne tik nuotraukos ikelimas
 * Apsauga, kad kiti negaletu prieiti prie nuotrauku ir kitu failu
 * Dizaino aptvarkymas
+  * Sugalvoti kazka vietoj sudinu table, kad telefone nrml atrodytu
 * Kodo optimizavimas
 * Mobili programele iphonams, androidams
 * Servo DDoS apsauga
